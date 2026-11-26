@@ -1,7 +1,7 @@
 # Pinned by digest, not just tag — the "pinned base image" non-negotiable from
 # docs/ARCHITECTURE.md §7.1 / backend/README.md. Digest verified against Docker Hub's
 # registry API for python:3.12.7-slim-bookworm; re-verify before bumping.
-FROM python:3.12.7-slim-bookworm@sha256:1c44018d7eb40488f29e7c6ad4991d3200507e14dca71b94fe61011815e98155
+FROM python:3.15.1-slim-bookworm@sha256:575f8bc12ec26542e0678bc6b60e385218248019d433157ec327264a78c3a853
 
 WORKDIR /app
 
